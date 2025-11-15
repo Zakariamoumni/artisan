@@ -1,0 +1,196 @@
+        /* ======================================================= */
+        /* BASE & TYPOGRAPHY */
+        /* ======================================================= */
+        :root {
+            --primary-color: #00c6ff; /* A vibrant blue */
+            --secondary-color: #0072ff; /* A slightly darker blue */
+            --dark-bg: #121212;
+            --light-bg: #f0f2f5;
+        }
+        body {
+            font-family: 'Poppins', sans-serif; /* Modern font */
+            color: #333;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif; /* خط جريء للعناوين */
+            font-weight: 700;
+        }
+        .text-primary-brand { color: var(--primary-color) !important; }
+        .bg-primary-brand { background-color: var(--primary-color) !important; }
+
+        /* ======================================================= */
+        /* HERO SECTION (الواجهة القوية) */
+        /* ======================================================= */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+        }
+        #hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            transform: translateX(-50%) translateY(-50%);
+            background-size: cover;
+        }
+        .hero .container {
+            position: relative;
+            z-index: 2;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 2rem;
+            border-radius: 15px;
+        }
+        .hero h1 {
+            font-size: 5rem;
+            font-weight: 900;
+            line-height: 1.1;
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+        }
+        .hero .lead {
+            font-size: 1.75rem;
+            margin-top: 20px;
+            font-weight: 300;
+        }
+        .btn-cta {
+            background-color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+            color: white;
+            font-weight: bold;
+            padding: 15px 40px;
+            border-radius: 50px;
+            transition: all 0.3s;
+        }
+        .btn-cta:hover {
+            background-color: white;
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transform: scale(1.05);
+        }
+
+        /* ======================================================= */
+        /* SERVICE CARDS */
+        /* ======================================================= */
+        .service-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: box-shadow 0.4s, transform 0.4s;
+            padding: 30px 20px;
+            text-align: center;
+            min-height: 300px;
+            background-color: white;
+        }
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+        }
+        .service-icon {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+            transition: color 0.3s;
+        }
+
+        /* ======================================================= */
+        /* NEW SECTIONS */
+        /* ======================================================= */
+        .problem-solution {
+            background-color: var(--light-bg);
+        }
+        .testimonial-card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            min-height: 250px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .testimonial-quote {
+            font-style: italic;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        .trust-bar {
+            background-color: var(--dark-bg);
+            color: white;
+        }
+        .trust-bar i {
+            color: var(--primary-color);
+        }
+        .mockup-section {
+            background-color: var(--light-bg);
+        }
+        .mockup-img {
+            max-width: 90%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* ======================================================= */
+        /* FOOTER */
+        /* ======================================================= */
+        footer {
+            background-color: var(--dark-bg);
+            color: #ccc;
+            padding: 40px 0;
+        }
+        footer a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        footer a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Dark Mode */
+        body.dark-mode {
+            background-color: var(--dark-bg);
+            color: #f0f2f5;
+        }
+        .dark-mode .service-card, .dark-mode .testimonial-card, .dark-mode #contactForm {
+            background-color: #2a2a2a;
+        }
+        .dark-mode .text-muted {
+            color: #aaa !important;
+        }
+
+        /* Chat Widget */
+        .chat-widget {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 300px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+        .chat-widget-header {
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+        .chat-widget-body {
+            padding: 15px;
+        }

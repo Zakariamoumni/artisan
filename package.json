@@ -1,0 +1,24 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "scripts.js",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zakariamoumni/artisan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Zakariamoumni/artisan/issues"
+  },
+  "homepage": "https://github.com/Zakariamoumni/artisan#readme",
+  "dependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}

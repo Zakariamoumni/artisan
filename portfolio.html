@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | LoGInoow</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ once: true });</script>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">LoGInoow<span class="text-primary-brand"></span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link btn btn-cta btn-sm ms-lg-3" href="index.html#contact">Get Started</a></li>
+                <li class="nav-item ms-lg-3">
+                    <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="darkModeToggle">
+                        <label class="form-check-label" for="darkModeToggle"><i class="fas fa-moon"></i></label>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section id="portfolio-detailed" class="py-6">
+    <div class="container py-5">
+        <h2 class="text-center mb-5 fw-bold">Our Portfolio</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300" class="card-img-top" alt="Project 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 1</h5>
+                        <p class="card-text">A case study of our work with a leading e-commerce brand. We increased their organic traffic by 150% in 6 months.</p>
+                        <a href="#" class="btn btn-primary">View Case Study</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300" class="card-img-top" alt="Project 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 2</h5>
+                        <p class="card-text">We designed and developed a high-converting landing page for a SaaS company, resulting in a 30% increase in sign-ups.</p>
+                        <a href="#" class="btn btn-primary">View Case Study</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://via.placeholder.com/400x300" class="card-img-top" alt="Project 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 3</h5>
+                        <p class="card-text">Our PPC campaign for a local business generated a 3x return on ad spend and a 50% increase in phone calls.</p>
+                        <a href="#" class="btn btn-primary">View Case Study</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 text-md-start mb-3">
+                <p class="fw-bold">LoGInoow</p>
+                <p class="small">The leading agency in results-driven digital marketing.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h6 class="text-white fw-bold">Quick Links</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 text-md-end">
+                <h6 class="text-white fw-bold">Contact Us</h6>
+                <p class="small mb-1"><i class="fas fa-envelope me-2"></i> contact@loginoow.com</p>
+                <div class="mt-3">
+                    <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-1"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="btn btn-sm btn-outline-light rounded-circle me-1"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr style="border-color: #333;">
+        <p class="small mb-0 text-center">&copy; 2025 LoGInoow. All rights reserved.</p>
+    </div>
+</footer>
+
+<div class="chat-widget">
+    <div class="chat-widget-header">
+        <h6 class="mb-0">Chat with us</h6>
+        <button class="btn btn-sm btn-link text-white" id="close-chat">&times;</button>
+    </div>
+    <div class="chat-widget-body">
+        <p>Hi there! How can we help you today?</p>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>
